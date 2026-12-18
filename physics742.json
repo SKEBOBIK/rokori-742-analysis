@@ -1,0 +1,1276 @@
+{
+  "RobloxPlayerBeta.exe": [
+    "Anchored",
+    "AutoJumpEnabled",
+    "AutoRotate",
+    "CanCollide",
+    "CanQuery",
+    "CanTouch",
+    "CollisionGroupId",
+    "Elasticity",
+    "Friction",
+    "Gravity",
+    "HipHeight",
+    "JumpHeight",
+    "JumpPower",
+    "MaxSlopeAngle",
+    "UseJumpPower",
+    "WalkSpeed"
+  ],
+  "RobloxPlayerBeta.dll": [],
+  "models": {
+    "models/content/avatar/characterR15.rbxm": {
+      "Humanoid.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Humanoid.AutoRotate": {
+        "true": 1
+      },
+      "Humanoid.HipHeight": {
+        "1.350000023841858": 1
+      },
+      "Humanoid.JumpHeight": {
+        "7.199999809265137": 1
+      },
+      "Humanoid.JumpPower": {
+        "50.0": 1
+      },
+      "Humanoid.MaxSlopeAngle": {
+        "89.0": 1
+      },
+      "Humanoid.UseJumpPower": {
+        "true": 1
+      },
+      "Humanoid.WalkSpeed": {
+        "16.0": 1
+      },
+      "MeshPart.Anchored": {
+        "false": 14
+      },
+      "MeshPart.CanCollide": {
+        "false": 12,
+        "true": 2
+      },
+      "MeshPart.CanQuery": {
+        "true": 14
+      },
+      "MeshPart.CanTouch": {
+        "true": 14
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 14
+      },
+      "Part.Anchored": {
+        "false": 2
+      },
+      "Part.CanCollide": {
+        "true": 2
+      },
+      "Part.CanQuery": {
+        "true": 2
+      },
+      "Part.CanTouch": {
+        "true": 2
+      },
+      "Part.CollisionGroupId": {
+        "0": 2
+      }
+    },
+    "models/content/avatar/characterR15DynamicHeadV2.rbxm": {
+      "Humanoid.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Humanoid.AutoRotate": {
+        "true": 1
+      },
+      "Humanoid.HipHeight": {
+        "2.0": 1
+      },
+      "Humanoid.JumpHeight": {
+        "7.199999809265137": 1
+      },
+      "Humanoid.JumpPower": {
+        "50.0": 1
+      },
+      "Humanoid.MaxSlopeAngle": {
+        "89.0": 1
+      },
+      "Humanoid.UseJumpPower": {
+        "true": 1
+      },
+      "Humanoid.WalkSpeed": {
+        "16.0": 1
+      },
+      "MeshPart.Anchored": {
+        "false": 15
+      },
+      "MeshPart.CanCollide": {
+        "false": 12,
+        "true": 3
+      },
+      "MeshPart.CanQuery": {
+        "true": 15
+      },
+      "MeshPart.CanTouch": {
+        "true": 15
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 15
+      },
+      "Part.Anchored": {
+        "false": 1
+      },
+      "Part.CanCollide": {
+        "true": 1
+      },
+      "Part.CanQuery": {
+        "true": 1
+      },
+      "Part.CanTouch": {
+        "true": 1
+      },
+      "Part.CollisionGroupId": {
+        "0": 1
+      }
+    },
+    "models/content/avatar/defaultDynamicHead.rbxm": {
+      "MeshPart.Anchored": {
+        "false": 1
+      },
+      "MeshPart.CanCollide": {
+        "true": 1
+      },
+      "MeshPart.CanQuery": {
+        "true": 1
+      },
+      "MeshPart.CanTouch": {
+        "true": 1
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 1
+      }
+    },
+    "models/content/avatar/unification/AdapterReference.rbxm": {
+      "MeshPart.Anchored": {
+        "false": 14
+      },
+      "MeshPart.CanCollide": {
+        "true": 2,
+        "false": 12
+      },
+      "MeshPart.CanQuery": {
+        "false": 14
+      },
+      "MeshPart.CanTouch": {
+        "false": 14
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 14
+      },
+      "Part.Anchored": {
+        "false": 5
+      },
+      "Part.CanCollide": {
+        "true": 1,
+        "false": 4
+      },
+      "Part.CanQuery": {
+        "true": 5
+      },
+      "Part.CanTouch": {
+        "true": 5
+      },
+      "Part.CollisionGroupId": {
+        "0": 5
+      }
+    },
+    "models/content/avatar/unification/CollisionHead.rbxm": {
+      "MeshPart.Anchored": {
+        "false": 1
+      },
+      "MeshPart.CanCollide": {
+        "false": 1
+      },
+      "MeshPart.CanQuery": {
+        "false": 1
+      },
+      "MeshPart.CanTouch": {
+        "false": 1
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 1
+      },
+      "Part.Anchored": {
+        "false": 1
+      },
+      "Part.CanCollide": {
+        "false": 1
+      },
+      "Part.CanQuery": {
+        "true": 1
+      },
+      "Part.CanTouch": {
+        "true": 1
+      },
+      "Part.CollisionGroupId": {
+        "0": 1
+      }
+    },
+    "models/content/avatar/unification/PhysicsReference.rbxm": {
+      "MeshPart.Anchored": {
+        "false": 6
+      },
+      "MeshPart.CanCollide": {
+        "true": 1,
+        "false": 5
+      },
+      "MeshPart.CanQuery": {
+        "false": 6
+      },
+      "MeshPart.CanTouch": {
+        "false": 6
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 6
+      },
+      "Part.Anchored": {
+        "false": 6
+      },
+      "Part.CanCollide": {
+        "true": 1,
+        "false": 5
+      },
+      "Part.CanQuery": {
+        "true": 6
+      },
+      "Part.CanTouch": {
+        "true": 6
+      },
+      "Part.CollisionGroupId": {
+        "0": 6
+      }
+    },
+    "models/content/avatar/unification/R15.rbxm": {
+      "Humanoid.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Humanoid.AutoRotate": {
+        "true": 1
+      },
+      "Humanoid.HipHeight": {
+        "2.0": 1
+      },
+      "Humanoid.JumpHeight": {
+        "7.199999809265137": 1
+      },
+      "Humanoid.JumpPower": {
+        "50.0": 1
+      },
+      "Humanoid.MaxSlopeAngle": {
+        "89.0": 1
+      },
+      "Humanoid.UseJumpPower": {
+        "true": 1
+      },
+      "Humanoid.WalkSpeed": {
+        "16.0": 1
+      },
+      "MeshPart.Anchored": {
+        "false": 15
+      },
+      "MeshPart.CanCollide": {
+        "false": 13,
+        "true": 2
+      },
+      "MeshPart.CanQuery": {
+        "true": 15
+      },
+      "MeshPart.CanTouch": {
+        "true": 15
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 15
+      },
+      "Part.Anchored": {
+        "false": 1
+      },
+      "Part.CanCollide": {
+        "true": 1
+      },
+      "Part.CanQuery": {
+        "true": 1
+      },
+      "Part.CanTouch": {
+        "true": 1
+      },
+      "Part.CollisionGroupId": {
+        "0": 1
+      }
+    },
+    "models/content/models/MaterialManager/material_model.rbxm": {
+      "MeshPart.Anchored": {
+        "false": 1
+      },
+      "MeshPart.CanCollide": {
+        "true": 1
+      },
+      "MeshPart.CanQuery": {
+        "true": 1
+      },
+      "MeshPart.CanTouch": {
+        "true": 1
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 1
+      }
+    },
+    "models/content/models/MaterialManager/smooth_material_model.rbxm": {
+      "MeshPart.Anchored": {
+        "false": 1
+      },
+      "MeshPart.CanCollide": {
+        "true": 1
+      },
+      "MeshPart.CanQuery": {
+        "true": 1
+      },
+      "MeshPart.CanTouch": {
+        "true": 1
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 1
+      }
+    },
+    "models/content/models/MaterialManager/sphere_model.rbxm": {
+      "MeshPart.Anchored": {
+        "false": 1
+      },
+      "MeshPart.CanCollide": {
+        "true": 1
+      },
+      "MeshPart.CanQuery": {
+        "true": 1
+      },
+      "MeshPart.CanTouch": {
+        "true": 1
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 1
+      }
+    },
+    "models/content/models/Thumbnails/AvatarCyclorama.rbxl": {
+      "MeshPart.Anchored": {
+        "true": 2
+      },
+      "MeshPart.CanCollide": {
+        "false": 2
+      },
+      "MeshPart.CanQuery": {
+        "true": 2
+      },
+      "MeshPart.CanTouch": {
+        "true": 2
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 2
+      },
+      "StarterPlayer.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Terrain.Anchored": {
+        "true": 1
+      },
+      "Terrain.CanCollide": {
+        "true": 1
+      },
+      "Terrain.CanQuery": {
+        "true": 1
+      },
+      "Terrain.CanTouch": {
+        "true": 1
+      },
+      "Terrain.CollisionGroupId": {
+        "0": 1
+      },
+      "Workspace.Gravity": {
+        "196.1999969482422": 1
+      }
+    },
+    "models/content/models/Thumbnails/MakeupEnvironment.rbxl": {
+      "Humanoid.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Humanoid.AutoRotate": {
+        "true": 1
+      },
+      "Humanoid.HipHeight": {
+        "2.192423105239868": 1
+      },
+      "Humanoid.JumpHeight": {
+        "7.199999809265137": 1
+      },
+      "Humanoid.JumpPower": {
+        "50.0": 1
+      },
+      "Humanoid.MaxSlopeAngle": {
+        "89.0": 1
+      },
+      "Humanoid.UseJumpPower": {
+        "true": 1
+      },
+      "Humanoid.WalkSpeed": {
+        "16.0": 1
+      },
+      "MeshPart.Anchored": {
+        "false": 14,
+        "true": 1
+      },
+      "MeshPart.CanCollide": {
+        "false": 13,
+        "true": 2
+      },
+      "MeshPart.CanQuery": {
+        "true": 15
+      },
+      "MeshPart.CanTouch": {
+        "true": 15
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 15
+      },
+      "Part.Anchored": {
+        "false": 2,
+        "true": 4
+      },
+      "Part.CanCollide": {
+        "true": 2,
+        "false": 4
+      },
+      "Part.CanQuery": {
+        "true": 3,
+        "false": 3
+      },
+      "Part.CanTouch": {
+        "true": 3,
+        "false": 3
+      },
+      "Part.CollisionGroupId": {
+        "0": 6
+      },
+      "StarterPlayer.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Terrain.Anchored": {
+        "true": 1
+      },
+      "Terrain.CanCollide": {
+        "true": 1
+      },
+      "Terrain.CanQuery": {
+        "true": 1
+      },
+      "Terrain.CanTouch": {
+        "true": 1
+      },
+      "Terrain.CollisionGroupId": {
+        "0": 1
+      },
+      "Workspace.Gravity": {
+        "196.1999969482422": 1
+      }
+    },
+    "models/content/models/Thumbnails/MakeupEnvironmentST1.rbxl": {
+      "Humanoid.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Humanoid.AutoRotate": {
+        "true": 1
+      },
+      "Humanoid.HipHeight": {
+        "2.192423105239868": 1
+      },
+      "Humanoid.JumpHeight": {
+        "7.199999809265137": 1
+      },
+      "Humanoid.JumpPower": {
+        "50.0": 1
+      },
+      "Humanoid.MaxSlopeAngle": {
+        "89.0": 1
+      },
+      "Humanoid.UseJumpPower": {
+        "true": 1
+      },
+      "Humanoid.WalkSpeed": {
+        "16.0": 1
+      },
+      "MeshPart.Anchored": {
+        "false": 15
+      },
+      "MeshPart.CanCollide": {
+        "false": 13,
+        "true": 2
+      },
+      "MeshPart.CanQuery": {
+        "true": 15
+      },
+      "MeshPart.CanTouch": {
+        "true": 15
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 15
+      },
+      "Part.Anchored": {
+        "false": 2,
+        "true": 4
+      },
+      "Part.CanCollide": {
+        "true": 2,
+        "false": 4
+      },
+      "Part.CanQuery": {
+        "true": 3,
+        "false": 3
+      },
+      "Part.CanTouch": {
+        "true": 3,
+        "false": 3
+      },
+      "Part.CollisionGroupId": {
+        "0": 6
+      },
+      "StarterPlayer.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Terrain.Anchored": {
+        "true": 1
+      },
+      "Terrain.CanCollide": {
+        "true": 1
+      },
+      "Terrain.CanQuery": {
+        "true": 1
+      },
+      "Terrain.CanTouch": {
+        "true": 1
+      },
+      "Terrain.CollisionGroupId": {
+        "0": 1
+      },
+      "Workspace.Gravity": {
+        "196.1999969482422": 1
+      }
+    },
+    "models/content/models/Thumbnails/MakeupLighting.rbxm": {
+      "Part.Anchored": {
+        "true": 4
+      },
+      "Part.CanCollide": {
+        "false": 4
+      },
+      "Part.CanQuery": {
+        "true": 1,
+        "false": 3
+      },
+      "Part.CanTouch": {
+        "true": 1,
+        "false": 3
+      },
+      "Part.CollisionGroupId": {
+        "0": 4
+      }
+    },
+    "models/content/models/Thumbnails/Mannequins/R15-plus.rbxm": {
+      "Humanoid.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Humanoid.AutoRotate": {
+        "true": 1
+      },
+      "Humanoid.HipHeight": {
+        "3.5524444580078125": 1
+      },
+      "Humanoid.JumpHeight": {
+        "7.199999809265137": 1
+      },
+      "Humanoid.JumpPower": {
+        "50.0": 1
+      },
+      "Humanoid.MaxSlopeAngle": {
+        "89.0": 1
+      },
+      "Humanoid.UseJumpPower": {
+        "true": 1
+      },
+      "Humanoid.WalkSpeed": {
+        "16.0": 1
+      },
+      "MeshPart.Anchored": {
+        "false": 15
+      },
+      "MeshPart.CanCollide": {
+        "true": 3,
+        "false": 12
+      },
+      "MeshPart.CanQuery": {
+        "true": 15
+      },
+      "MeshPart.CanTouch": {
+        "true": 15
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 15
+      },
+      "Part.Anchored": {
+        "false": 1
+      },
+      "Part.CanCollide": {
+        "true": 1
+      },
+      "Part.CanQuery": {
+        "true": 1
+      },
+      "Part.CanTouch": {
+        "true": 1
+      },
+      "Part.CollisionGroupId": {
+        "0": 1
+      }
+    },
+    "models/content/models/Thumbnails/Mannequins/R15.rbxm": {
+      "Humanoid.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Humanoid.AutoRotate": {
+        "true": 1
+      },
+      "Humanoid.HipHeight": {
+        "1.350000023841858": 1
+      },
+      "Humanoid.JumpHeight": {
+        "7.199999809265137": 1
+      },
+      "Humanoid.JumpPower": {
+        "50.0": 1
+      },
+      "Humanoid.MaxSlopeAngle": {
+        "89.0": 1
+      },
+      "Humanoid.UseJumpPower": {
+        "true": 1
+      },
+      "Humanoid.WalkSpeed": {
+        "16.0": 1
+      },
+      "MeshPart.Anchored": {
+        "false": 14
+      },
+      "MeshPart.CanCollide": {
+        "false": 12,
+        "true": 2
+      },
+      "MeshPart.CanQuery": {
+        "true": 14
+      },
+      "MeshPart.CanTouch": {
+        "true": 14
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 14
+      },
+      "Part.Anchored": {
+        "false": 2
+      },
+      "Part.CanCollide": {
+        "true": 2
+      },
+      "Part.CanQuery": {
+        "true": 2
+      },
+      "Part.CanTouch": {
+        "true": 2
+      },
+      "Part.CollisionGroupId": {
+        "0": 2
+      }
+    },
+    "models/content/models/Thumbnails/Mannequins/R6.rbxm": {
+      "Humanoid.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Humanoid.AutoRotate": {
+        "true": 1
+      },
+      "Humanoid.HipHeight": {
+        "0.0": 1
+      },
+      "Humanoid.JumpHeight": {
+        "7.199999809265137": 1
+      },
+      "Humanoid.JumpPower": {
+        "50.0": 1
+      },
+      "Humanoid.MaxSlopeAngle": {
+        "89.0": 1
+      },
+      "Humanoid.UseJumpPower": {
+        "true": 1
+      },
+      "Humanoid.WalkSpeed": {
+        "16.0": 1
+      },
+      "Part.Anchored": {
+        "false": 7
+      },
+      "Part.CanCollide": {
+        "true": 3,
+        "false": 4
+      },
+      "Part.CanQuery": {
+        "true": 7
+      },
+      "Part.CanTouch": {
+        "true": 7
+      },
+      "Part.CollisionGroupId": {
+        "0": 7
+      }
+    },
+    "models/content/models/Thumbnails/Mannequins/Rthro.rbxm": {
+      "Humanoid.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Humanoid.AutoRotate": {
+        "true": 1
+      },
+      "Humanoid.HipHeight": {
+        "2.443260908126831": 1
+      },
+      "Humanoid.JumpHeight": {
+        "7.199999809265137": 1
+      },
+      "Humanoid.JumpPower": {
+        "50.0": 1
+      },
+      "Humanoid.MaxSlopeAngle": {
+        "89.0": 1
+      },
+      "Humanoid.UseJumpPower": {
+        "true": 1
+      },
+      "Humanoid.WalkSpeed": {
+        "16.0": 1
+      },
+      "MeshPart.Anchored": {
+        "false": 15
+      },
+      "MeshPart.CanCollide": {
+        "true": 3,
+        "false": 12
+      },
+      "MeshPart.CanQuery": {
+        "true": 15
+      },
+      "MeshPart.CanTouch": {
+        "true": 15
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 15
+      },
+      "Part.Anchored": {
+        "false": 1
+      },
+      "Part.CanCollide": {
+        "true": 1
+      },
+      "Part.CanQuery": {
+        "true": 1
+      },
+      "Part.CanTouch": {
+        "true": 1
+      },
+      "Part.CollisionGroupId": {
+        "0": 1
+      }
+    },
+    "models/ExtraContent/models/AccessoryAdjustment/Ring.rbxm": {
+      "MeshPart.Anchored": {
+        "false": 1
+      },
+      "MeshPart.CanCollide": {
+        "true": 1
+      },
+      "MeshPart.CanQuery": {
+        "true": 1
+      },
+      "MeshPart.CanTouch": {
+        "true": 1
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 1
+      }
+    },
+    "models/ExtraContent/models/AvatarContextMenu/AvatarContextArrow.rbxm": {
+      "UnionOperation.Anchored": {
+        "false": 1
+      },
+      "UnionOperation.CanCollide": {
+        "true": 1
+      },
+      "UnionOperation.CollisionGroupId": {
+        "0": 1
+      },
+      "UnionOperation.Elasticity": {
+        "0.5": 1
+      },
+      "UnionOperation.Friction": {
+        "0.30000001192092896": 1
+      }
+    },
+    "models/ExtraContent/models/Photobooth/AbyssBlue.rbxm": {
+      "MeshPart.Anchored": {
+        "true": 3
+      },
+      "MeshPart.CanCollide": {
+        "true": 3
+      },
+      "MeshPart.CanQuery": {
+        "true": 3
+      },
+      "MeshPart.CanTouch": {
+        "true": 3
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 3
+      },
+      "Part.Anchored": {
+        "true": 4,
+        "false": 1
+      },
+      "Part.CanCollide": {
+        "false": 4,
+        "true": 1
+      },
+      "Part.CanQuery": {
+        "false": 4,
+        "true": 1
+      },
+      "Part.CanTouch": {
+        "false": 4,
+        "true": 1
+      },
+      "Part.CollisionGroupId": {
+        "0": 5
+      }
+    },
+    "models/ExtraContent/models/Photobooth/AbyssBlueLight.rbxm": {
+      "MeshPart.Anchored": {
+        "true": 3
+      },
+      "MeshPart.CanCollide": {
+        "true": 3
+      },
+      "MeshPart.CanQuery": {
+        "true": 3
+      },
+      "MeshPart.CanTouch": {
+        "true": 3
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 3
+      },
+      "Part.Anchored": {
+        "true": 5
+      },
+      "Part.CanCollide": {
+        "true": 5
+      },
+      "Part.CanQuery": {
+        "true": 5
+      },
+      "Part.CanTouch": {
+        "true": 5
+      },
+      "Part.CollisionGroupId": {
+        "0": 5
+      }
+    },
+    "models/ExtraContent/places/AbuseReportingTest.rbxl": {
+      "MeshPart.Anchored": {
+        "true": 1
+      },
+      "MeshPart.CanCollide": {
+        "true": 1
+      },
+      "MeshPart.CanQuery": {
+        "true": 1
+      },
+      "MeshPart.CanTouch": {
+        "true": 1
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 1
+      },
+      "Part.Anchored": {
+        "true": 1
+      },
+      "Part.CanCollide": {
+        "false": 1
+      },
+      "Part.CanQuery": {
+        "true": 1
+      },
+      "Part.CanTouch": {
+        "true": 1
+      },
+      "Part.CollisionGroupId": {
+        "0": 1
+      },
+      "StarterPlayer.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Terrain.Anchored": {
+        "true": 1
+      },
+      "Terrain.CanCollide": {
+        "true": 1
+      },
+      "Terrain.CanQuery": {
+        "true": 1
+      },
+      "Terrain.CanTouch": {
+        "true": 1
+      },
+      "Terrain.CollisionGroupId": {
+        "0": 1
+      },
+      "Workspace.Gravity": {
+        "196.1999969482422": 1
+      }
+    },
+    "models/ExtraContent/places/Maquettes.rbxl": {
+      "Humanoid.AutoJumpEnabled": {
+        "true": 2
+      },
+      "Humanoid.AutoRotate": {
+        "true": 2
+      },
+      "Humanoid.HipHeight": {
+        "1.350000023841858": 1,
+        "0.0": 1
+      },
+      "Humanoid.JumpHeight": {
+        "7.199999809265137": 2
+      },
+      "Humanoid.JumpPower": {
+        "50.0": 2
+      },
+      "Humanoid.MaxSlopeAngle": {
+        "89.0": 2
+      },
+      "Humanoid.UseJumpPower": {
+        "true": 2
+      },
+      "Humanoid.WalkSpeed": {
+        "16.0": 2
+      },
+      "MeshPart.Anchored": {
+        "true": 19,
+        "false": 14
+      },
+      "MeshPart.CanCollide": {
+        "false": 25,
+        "true": 8
+      },
+      "MeshPart.CanQuery": {
+        "true": 33
+      },
+      "MeshPart.CanTouch": {
+        "true": 33
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 33
+      },
+      "Part.Anchored": {
+        "true": 6,
+        "false": 10
+      },
+      "Part.CanCollide": {
+        "true": 10,
+        "false": 6
+      },
+      "Part.CanQuery": {
+        "true": 16
+      },
+      "Part.CanTouch": {
+        "true": 16
+      },
+      "Part.CollisionGroupId": {
+        "0": 16
+      },
+      "SpawnLocation.Anchored": {
+        "true": 1
+      },
+      "SpawnLocation.CanCollide": {
+        "false": 1
+      },
+      "SpawnLocation.CanQuery": {
+        "true": 1
+      },
+      "SpawnLocation.CanTouch": {
+        "true": 1
+      },
+      "SpawnLocation.CollisionGroupId": {
+        "0": 1
+      },
+      "StarterPlayer.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Terrain.Anchored": {
+        "true": 1
+      },
+      "Terrain.CanCollide": {
+        "true": 1
+      },
+      "Terrain.CanQuery": {
+        "true": 1
+      },
+      "Terrain.CanTouch": {
+        "true": 1
+      },
+      "Terrain.CollisionGroupId": {
+        "0": 1
+      },
+      "Workspace.Gravity": {
+        "196.1999969482422": 1
+      }
+    },
+    "models/ExtraContent/places/Mobile.rbxl": {
+      "Humanoid.AutoJumpEnabled": {
+        "true": 2
+      },
+      "Humanoid.AutoRotate": {
+        "true": 2
+      },
+      "Humanoid.HipHeight": {
+        "0.0": 1,
+        "1.350000023841858": 1
+      },
+      "Humanoid.JumpHeight": {
+        "7.199999809265137": 2
+      },
+      "Humanoid.JumpPower": {
+        "50.0": 2
+      },
+      "Humanoid.MaxSlopeAngle": {
+        "89.0": 2
+      },
+      "Humanoid.UseJumpPower": {
+        "true": 2
+      },
+      "Humanoid.WalkSpeed": {
+        "16.0": 2
+      },
+      "MeshPart.Anchored": {
+        "false": 14,
+        "true": 7
+      },
+      "MeshPart.CanCollide": {
+        "false": 14,
+        "true": 7
+      },
+      "MeshPart.CanQuery": {
+        "true": 21
+      },
+      "MeshPart.CanTouch": {
+        "true": 21
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 21
+      },
+      "Part.Anchored": {
+        "false": 13,
+        "true": 308
+      },
+      "Part.CanCollide": {
+        "true": 14,
+        "false": 307
+      },
+      "Part.CanQuery": {
+        "true": 321
+      },
+      "Part.CanTouch": {
+        "true": 321
+      },
+      "Part.CollisionGroupId": {
+        "0": 321
+      },
+      "StarterPlayer.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Terrain.Anchored": {
+        "true": 1
+      },
+      "Terrain.CanCollide": {
+        "true": 1
+      },
+      "Terrain.CanQuery": {
+        "true": 1
+      },
+      "Terrain.CanTouch": {
+        "true": 1
+      },
+      "Terrain.CollisionGroupId": {
+        "0": 1
+      },
+      "UnionOperation.Anchored": {
+        "true": 87
+      },
+      "UnionOperation.CanCollide": {
+        "false": 87
+      },
+      "UnionOperation.CanQuery": {
+        "true": 87
+      },
+      "UnionOperation.CanTouch": {
+        "true": 87
+      },
+      "UnionOperation.CollisionGroupId": {
+        "0": 87
+      },
+      "Workspace.Gravity": {
+        "0.0": 1
+      }
+    },
+    "models/ExtraContent/places/MobileChatPlace.rbxl": {
+      "StarterPlayer.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Terrain.Anchored": {
+        "true": 1
+      },
+      "Terrain.CanCollide": {
+        "true": 1
+      },
+      "Terrain.CollisionGroupId": {
+        "0": 1
+      },
+      "Terrain.Elasticity": {
+        "0.30000001192092896": 1
+      },
+      "Terrain.Friction": {
+        "0.5": 1
+      },
+      "Workspace.Gravity": {
+        "196.1999969482422": 1
+      }
+    },
+    "models/ExtraContent/places/RhodiumUnitTest.rbxl": {
+      "Part.Anchored": {
+        "true": 1
+      },
+      "Part.CanCollide": {
+        "true": 1
+      },
+      "Part.CollisionGroupId": {
+        "0": 1
+      },
+      "Part.Elasticity": {
+        "0.5": 1
+      },
+      "Part.Friction": {
+        "0.30000001192092896": 1
+      },
+      "StarterPlayer.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Terrain.Anchored": {
+        "true": 1
+      },
+      "Terrain.CanCollide": {
+        "true": 1
+      },
+      "Terrain.CollisionGroupId": {
+        "0": 1
+      },
+      "Terrain.Elasticity": {
+        "0.30000001192092896": 1
+      },
+      "Terrain.Friction": {
+        "0.5": 1
+      },
+      "Workspace.Gravity": {
+        "196.1999969482422": 1
+      }
+    },
+    "models/ExtraContent/places/VRFTUX.rbxl": {
+      "MeshPart.Anchored": {
+        "true": 94
+      },
+      "MeshPart.CanCollide": {
+        "true": 77,
+        "false": 17
+      },
+      "MeshPart.CanQuery": {
+        "true": 94
+      },
+      "MeshPart.CanTouch": {
+        "true": 94
+      },
+      "MeshPart.CollisionGroupId": {
+        "0": 94
+      },
+      "Part.Anchored": {
+        "true": 74
+      },
+      "Part.CanCollide": {
+        "true": 74
+      },
+      "Part.CanQuery": {
+        "true": 74
+      },
+      "Part.CanTouch": {
+        "true": 74
+      },
+      "Part.CollisionGroupId": {
+        "0": 74
+      },
+      "SpawnLocation.Anchored": {
+        "true": 1
+      },
+      "SpawnLocation.CanCollide": {
+        "true": 1
+      },
+      "SpawnLocation.CanQuery": {
+        "true": 1
+      },
+      "SpawnLocation.CanTouch": {
+        "true": 1
+      },
+      "SpawnLocation.CollisionGroupId": {
+        "0": 1
+      },
+      "StarterPlayer.AutoJumpEnabled": {
+        "true": 1
+      },
+      "Terrain.Anchored": {
+        "true": 1
+      },
+      "Terrain.CanCollide": {
+        "true": 1
+      },
+      "Terrain.CanQuery": {
+        "true": 1
+      },
+      "Terrain.CanTouch": {
+        "true": 1
+      },
+      "Terrain.CollisionGroupId": {
+        "0": 1
+      },
+      "Workspace.Gravity": {
+        "196.1999969482422": 1
+      }
+    }
+  }
+}
