@@ -1,0 +1,3338 @@
+{
+ "content/avatar/animations/humanoidR15AnimateChildren.rbxm": {
+  "3": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770677",
+   "Name": "CheerAnim",
+   "parent": 2
+  },
+  "5": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765644",
+   "Name": "ClimbAnim",
+   "parent": 4
+  },
+  "7": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507771019",
+   "Name": "Animation1",
+   "parent": 6
+  },
+  "9": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507771955",
+   "Name": "Animation2",
+   "parent": 6
+  },
+  "11": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507772104",
+   "Name": "Animation3",
+   "parent": 6
+  },
+  "14": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776043",
+   "Name": "Animation1",
+   "parent": 13
+  },
+  "16": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776720",
+   "Name": "Animation2",
+   "parent": 13
+  },
+  "18": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776879",
+   "Name": "Animation3",
+   "parent": 13
+  },
+  "21": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777268",
+   "Name": "Animation1",
+   "parent": 20
+  },
+  "23": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777451",
+   "Name": "Animation2",
+   "parent": 20
+  },
+  "25": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777623",
+   "Name": "Animation3",
+   "parent": 20
+  },
+  "28": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507767968",
+   "Name": "FallAnim",
+   "parent": 27
+  },
+  "30": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766388",
+   "Name": "Animation1",
+   "parent": 29
+  },
+  "32": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766666",
+   "Name": "Animation2",
+   "parent": 29
+  },
+  "35": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765000",
+   "Name": "JumpAnim",
+   "parent": 34
+  },
+  "37": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770818",
+   "Name": "LaughAnim",
+   "parent": 36
+  },
+  "39": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770453",
+   "Name": "PointAnim",
+   "parent": 38
+  },
+  "41": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913376220",
+   "Name": "RunAnim",
+   "parent": 40
+  },
+  "43": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=2506281703",
+   "Name": "SitAnim",
+   "parent": 42
+  },
+  "45": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913384386",
+   "Name": "Swim",
+   "parent": 44
+  },
+  "47": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913389285",
+   "Name": "SwimIdle",
+   "parent": 46
+  },
+  "49": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=522638767",
+   "Name": "ToolLungeAnim",
+   "parent": 48
+  },
+  "51": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507768375",
+   "Name": "ToolNoneAnim",
+   "parent": 50
+  },
+  "53": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=522635514",
+   "Name": "ToolSlashAnim",
+   "parent": 52
+  },
+  "55": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913402848",
+   "Name": "WalkAnim",
+   "parent": 54
+  },
+  "57": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770239",
+   "Name": "WaveAnim",
+   "parent": 56
+  }
+ },
+ "content/avatar/animations/humanoidR15AnimateChildren_DEPRECATED_20260902.rbxm": {
+  "3": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770677",
+   "Name": "CheerAnim",
+   "parent": 2
+  },
+  "5": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765644",
+   "Name": "ClimbAnim",
+   "parent": 4
+  },
+  "7": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507771019",
+   "Name": "Animation1",
+   "parent": 6
+  },
+  "9": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507771955",
+   "Name": "Animation2",
+   "parent": 6
+  },
+  "11": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507772104",
+   "Name": "Animation3",
+   "parent": 6
+  },
+  "14": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776043",
+   "Name": "Animation1",
+   "parent": 13
+  },
+  "16": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776720",
+   "Name": "Animation2",
+   "parent": 13
+  },
+  "18": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776879",
+   "Name": "Animation3",
+   "parent": 13
+  },
+  "21": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777268",
+   "Name": "Animation1",
+   "parent": 20
+  },
+  "23": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777451",
+   "Name": "Animation2",
+   "parent": 20
+  },
+  "25": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777623",
+   "Name": "Animation3",
+   "parent": 20
+  },
+  "28": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507767968",
+   "Name": "FallAnim",
+   "parent": 27
+  },
+  "30": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766388",
+   "Name": "Animation1",
+   "parent": 29
+  },
+  "32": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766666",
+   "Name": "Animation2",
+   "parent": 29
+  },
+  "35": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765000",
+   "Name": "JumpAnim",
+   "parent": 34
+  },
+  "37": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770818",
+   "Name": "LaughAnim",
+   "parent": 36
+  },
+  "39": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770453",
+   "Name": "PointAnim",
+   "parent": 38
+  },
+  "41": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913376220",
+   "Name": "RunAnim",
+   "parent": 40
+  },
+  "43": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=2506281703",
+   "Name": "SitAnim",
+   "parent": 42
+  },
+  "45": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=2510199791",
+   "Name": "Swim",
+   "parent": 44
+  },
+  "47": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=2510201162",
+   "Name": "SwimIdle",
+   "parent": 46
+  },
+  "49": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=522638767",
+   "Name": "ToolLungeAnim",
+   "parent": 48
+  },
+  "51": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507768375",
+   "Name": "ToolNoneAnim",
+   "parent": 50
+  },
+  "53": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=522635514",
+   "Name": "ToolSlashAnim",
+   "parent": 52
+  },
+  "55": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913402848",
+   "Name": "WalkAnim",
+   "parent": 54
+  },
+  "57": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770239",
+   "Name": "WaveAnim",
+   "parent": 56
+  }
+ },
+ "content/avatar/animations/humanoidR6AnimateChildren.rbxm": {
+  "3": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180436334",
+   "Name": "ClimbAnim",
+   "parent": 2
+  },
+  "5": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180436148",
+   "Name": "FallAnim",
+   "parent": 4
+  },
+  "7": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180435571",
+   "Name": "Animation1",
+   "parent": 6
+  },
+  "9": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180435792",
+   "Name": "Animation2",
+   "parent": 6
+  },
+  "12": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=125750702",
+   "Name": "JumpAnim",
+   "parent": 11
+  },
+  "14": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180426354",
+   "Name": "RunAnim",
+   "parent": 13
+  },
+  "16": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=178130996",
+   "Name": "SitAnim",
+   "parent": 15
+  },
+  "18": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=182393478",
+   "Name": "ToolNoneAnim",
+   "parent": 17
+  },
+  "20": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180426354",
+   "Name": "WalkAnim",
+   "parent": 19
+  }
+ },
+ "content/avatar/scripts/humanoidAnimatePlayEmote.rbxm": {
+  "2": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180435571",
+   "Name": "Animation1",
+   "parent": 1
+  },
+  "4": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180435792",
+   "Name": "Animation2",
+   "parent": 1
+  },
+  "7": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180426354",
+   "Name": "WalkAnim",
+   "parent": 6
+  },
+  "9": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180426354",
+   "Name": "RunAnim",
+   "parent": 8
+  },
+  "11": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=125750702",
+   "Name": "JumpAnim",
+   "parent": 10
+  },
+  "13": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180436334",
+   "Name": "ClimbAnim",
+   "parent": 12
+  },
+  "15": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=182393478",
+   "Name": "ToolNoneAnim",
+   "parent": 14
+  },
+  "17": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180436148",
+   "Name": "FallAnim",
+   "parent": 16
+  },
+  "19": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=178130996",
+   "Name": "SitAnim",
+   "parent": 18
+  }
+ },
+ "content/avatar/scripts/humanoidAnimateR15_DEPRECATED_20260813.rbxm": {
+  "2": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770677",
+   "Name": "CheerAnim",
+   "parent": 1
+  },
+  "4": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765644",
+   "Name": "ClimbAnim",
+   "parent": 3
+  },
+  "6": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507771019",
+   "Name": "Animation1",
+   "parent": 5
+  },
+  "8": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507771955",
+   "Name": "Animation2",
+   "parent": 5
+  },
+  "10": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507772104",
+   "Name": "Animation3",
+   "parent": 5
+  },
+  "13": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776043",
+   "Name": "Animation1",
+   "parent": 12
+  },
+  "15": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776720",
+   "Name": "Animation2",
+   "parent": 12
+  },
+  "17": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776879",
+   "Name": "Animation3",
+   "parent": 12
+  },
+  "20": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777268",
+   "Name": "Animation1",
+   "parent": 19
+  },
+  "22": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777451",
+   "Name": "Animation2",
+   "parent": 19
+  },
+  "24": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777623",
+   "Name": "Animation3",
+   "parent": 19
+  },
+  "27": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507767968",
+   "Name": "FallAnim",
+   "parent": 26
+  },
+  "29": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766388",
+   "Name": "Animation1",
+   "parent": 28
+  },
+  "31": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766666",
+   "Name": "Animation2",
+   "parent": 28
+  },
+  "34": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765000",
+   "Name": "JumpAnim",
+   "parent": 33
+  },
+  "36": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770818",
+   "Name": "LaughAnim",
+   "parent": 35
+  },
+  "38": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770453",
+   "Name": "PointAnim",
+   "parent": 37
+  },
+  "40": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=2506281703",
+   "Name": "SitAnim",
+   "parent": 39
+  },
+  "42": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=522638767",
+   "Name": "ToolLungeAnim",
+   "parent": 41
+  },
+  "44": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507768375",
+   "Name": "ToolNoneAnim",
+   "parent": 43
+  },
+  "46": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=522635514",
+   "Name": "ToolSlashAnim",
+   "parent": 45
+  },
+  "48": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770239",
+   "Name": "WaveAnim",
+   "parent": 47
+  },
+  "51": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913376220",
+   "Name": "RunAnim",
+   "parent": 50
+  },
+  "53": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913384386",
+   "Name": "Swim",
+   "parent": 52
+  },
+  "55": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913389285",
+   "Name": "SwimIdle",
+   "parent": 54
+  },
+  "57": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913402848",
+   "Name": "WalkAnim",
+   "parent": 56
+  },
+  "60": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://101552560347020",
+   "Name": "Animation1",
+   "parent": 59
+  }
+ },
+ "content/avatar/scripts/humanoidRunFamilyWithDiagonals.rbxm": {
+  "1": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10899968825",
+   "Name": "RunAnim",
+   "parent": 0
+  },
+  "3": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10358526981",
+   "Name": "RunBackAnim",
+   "parent": 2
+  },
+  "5": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10382960556",
+   "Name": "RunBackwardLeftAnim",
+   "parent": 4
+  },
+  "7": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10382949241",
+   "Name": "RunBackwardRightAnim",
+   "parent": 6
+  },
+  "9": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10319903622",
+   "Name": "RunForwardLeftAnim",
+   "parent": 8
+  },
+  "11": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10319882993",
+   "Name": "RunForwardRightAnim",
+   "parent": 10
+  },
+  "13": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10404604071",
+   "Name": "RunLeftAnim",
+   "parent": 12
+  },
+  "15": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10847298457",
+   "Name": "RunLeft2Anim",
+   "parent": 14
+  },
+  "17": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10404627994",
+   "Name": "RunRightAnim",
+   "parent": 16
+  },
+  "19": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10847291554",
+   "Name": "RunRight2Anim",
+   "parent": 18
+  }
+ },
+ "content/avatar/scripts/humanoidWalkFamilyWithDiagonals.rbxm": {
+  "1": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10921541949",
+   "Name": "WalkAnim",
+   "parent": 0
+  },
+  "3": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10358505520",
+   "Name": "WalkBackAnim",
+   "parent": 2
+  },
+  "5": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10382771806",
+   "Name": "WalkBackwardLeftAnim",
+   "parent": 4
+  },
+  "7": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10382635795",
+   "Name": "WalkBackwardRightAnim",
+   "parent": 6
+  },
+  "9": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10404251500",
+   "Name": "WalkForwardLeftAnim",
+   "parent": 8
+  },
+  "11": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10404269576",
+   "Name": "WalkForwardRight",
+   "parent": 10
+  },
+  "13": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10404377900",
+   "Name": "WalkLeftAnim",
+   "parent": 12
+  },
+  "15": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10847061332",
+   "Name": "WalkLeft2Anim",
+   "parent": 14
+  },
+  "17": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10404404615",
+   "Name": "WalkRightAnim",
+   "parent": 16
+  },
+  "19": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://10847107747",
+   "Name": "WalkRight2Anim",
+   "parent": 18
+  }
+ },
+ "content/avatar/scripts/R15MoodsV2.rbxm": {
+  "1": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=14366558676",
+   "Name": "Animation1",
+   "parent": 0
+  }
+ },
+ "content/avatar/unification/humanoidAnimateR6WithFace.rbxm": {
+  "2": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180435571",
+   "Name": "Animation1",
+   "parent": 1
+  },
+  "4": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180435792",
+   "Name": "Animation2",
+   "parent": 1
+  },
+  "7": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180426354",
+   "Name": "WalkAnim",
+   "parent": 6
+  },
+  "9": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180426354",
+   "Name": "RunAnim",
+   "parent": 8
+  },
+  "11": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=14464997074",
+   "Name": "JumpAnim",
+   "parent": 10
+  },
+  "13": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=14464296944",
+   "Name": "ClimbAnim",
+   "parent": 12
+  },
+  "15": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=182393478",
+   "Name": "ToolNoneAnim",
+   "parent": 14
+  },
+  "17": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=14464364913",
+   "Name": "FallAnim",
+   "parent": 16
+  },
+  "19": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=178130996",
+   "Name": "SitAnim",
+   "parent": 18
+  }
+ },
+ "content/avatar/unification/humanoidClassicAnimateDefaultChildren.rbxm": {
+  "2": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521021991",
+   "Name": "CheerAnim",
+   "parent": 1
+  },
+  "4": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12520982150",
+   "Name": "ClimbAnim",
+   "parent": 3
+  },
+  "6": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521009666",
+   "Name": "Animation1",
+   "parent": 5
+  },
+  "8": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521151637",
+   "Name": "Animation2",
+   "parent": 5
+  },
+  "10": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521015053",
+   "Name": "Animation3",
+   "parent": 5
+  },
+  "13": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521169800",
+   "Name": "Animation1",
+   "parent": 12
+  },
+  "15": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521173533",
+   "Name": "Animation2",
+   "parent": 12
+  },
+  "17": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521027874",
+   "Name": "Animation3",
+   "parent": 12
+  },
+  "20": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521178362",
+   "Name": "Animation1",
+   "parent": 19
+  },
+  "22": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521181508",
+   "Name": "Animation2",
+   "parent": 19
+  },
+  "24": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521184133",
+   "Name": "Animation3",
+   "parent": 19
+  },
+  "27": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12520972571",
+   "Name": "FallAnim",
+   "parent": 26
+  },
+  "29": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521158637",
+   "Name": "Animation1",
+   "parent": 28
+  },
+  "31": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521162526",
+   "Name": "Animation2",
+   "parent": 28
+  },
+  "34": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12520880485",
+   "Name": "JumpAnim",
+   "parent": 33
+  },
+  "36": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521018724",
+   "Name": "LaughAnim",
+   "parent": 35
+  },
+  "38": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521007694",
+   "Name": "PointAnim",
+   "parent": 37
+  },
+  "40": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12518152696",
+   "Name": "RunAnim",
+   "parent": 39
+  },
+  "42": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12520993168",
+   "Name": "SitAnim",
+   "parent": 41
+  },
+  "44": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521002003",
+   "Name": "ToolLungeAnim",
+   "parent": 43
+  },
+  "46": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12520996634",
+   "Name": "ToolNoneAnim",
+   "parent": 45
+  },
+  "48": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12520999032",
+   "Name": "ToolSlashAnim",
+   "parent": 47
+  },
+  "50": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12518152696",
+   "Name": "WalkAnim",
+   "parent": 49
+  },
+  "52": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=12521004586",
+   "Name": "WaveAnim",
+   "parent": 51
+  }
+ },
+ "content/models/Thumbnails/AvatarCyclorama.rbxl": {
+  "1": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 0
+  }
+ },
+ "content/models/Thumbnails/MakeupCameras.rbxm": {
+  "1": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 0
+  },
+  "2": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 0
+  },
+  "3": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 0
+  },
+  "4": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 0
+  },
+  "5": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 0
+  }
+ },
+ "content/models/Thumbnails/MakeupEnvironment.rbxl": {
+  "197": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770677",
+   "Name": "CheerAnim",
+   "parent": 196
+  },
+  "199": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765644",
+   "Name": "ClimbAnim",
+   "parent": 198
+  },
+  "201": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507771019",
+   "Name": "Animation1",
+   "parent": 200
+  },
+  "203": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507771955",
+   "Name": "Animation2",
+   "parent": 200
+  },
+  "205": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507772104",
+   "Name": "Animation3",
+   "parent": 200
+  },
+  "208": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776043",
+   "Name": "Animation1",
+   "parent": 207
+  },
+  "210": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776720",
+   "Name": "Animation2",
+   "parent": 207
+  },
+  "212": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776879",
+   "Name": "Animation3",
+   "parent": 207
+  },
+  "215": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777268",
+   "Name": "Animation1",
+   "parent": 214
+  },
+  "217": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777451",
+   "Name": "Animation2",
+   "parent": 214
+  },
+  "219": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777623",
+   "Name": "Animation3",
+   "parent": 214
+  },
+  "222": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507767968",
+   "Name": "FallAnim",
+   "parent": 221
+  },
+  "224": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766388",
+   "Name": "Animation1",
+   "parent": 223
+  },
+  "226": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766666",
+   "Name": "Animation2",
+   "parent": 223
+  },
+  "229": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765000",
+   "Name": "JumpAnim",
+   "parent": 228
+  },
+  "231": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770818",
+   "Name": "LaughAnim",
+   "parent": 230
+  },
+  "233": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770453",
+   "Name": "PointAnim",
+   "parent": 232
+  },
+  "235": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=2506281703",
+   "Name": "SitAnim",
+   "parent": 234
+  },
+  "237": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=522638767",
+   "Name": "ToolLungeAnim",
+   "parent": 236
+  },
+  "239": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507768375",
+   "Name": "ToolNoneAnim",
+   "parent": 238
+  },
+  "241": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=522635514",
+   "Name": "ToolSlashAnim",
+   "parent": 240
+  },
+  "243": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770239",
+   "Name": "WaveAnim",
+   "parent": 242
+  },
+  "246": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913376220",
+   "Name": "RunAnim",
+   "parent": 245
+  },
+  "248": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913384386",
+   "Name": "Swim",
+   "parent": 247
+  },
+  "250": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913389285",
+   "Name": "SwimIdle",
+   "parent": 249
+  },
+  "252": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913402848",
+   "Name": "WalkAnim",
+   "parent": 251
+  },
+  "255": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=7715096377",
+   "Name": "Animation1",
+   "parent": 254
+  },
+  "1": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 0
+  },
+  "4": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 3
+  },
+  "5": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 3
+  },
+  "6": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 3
+  },
+  "7": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 3
+  },
+  "8": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 3
+  }
+ },
+ "content/models/Thumbnails/MakeupEnvironmentST1.rbxl": {
+  "162": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770677",
+   "Name": "CheerAnim",
+   "parent": 161
+  },
+  "164": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765644",
+   "Name": "ClimbAnim",
+   "parent": 163
+  },
+  "166": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507771019",
+   "Name": "Animation1",
+   "parent": 165
+  },
+  "168": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507771955",
+   "Name": "Animation2",
+   "parent": 165
+  },
+  "170": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507772104",
+   "Name": "Animation3",
+   "parent": 165
+  },
+  "173": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776043",
+   "Name": "Animation1",
+   "parent": 172
+  },
+  "175": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776720",
+   "Name": "Animation2",
+   "parent": 172
+  },
+  "177": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776879",
+   "Name": "Animation3",
+   "parent": 172
+  },
+  "180": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777268",
+   "Name": "Animation1",
+   "parent": 179
+  },
+  "182": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777451",
+   "Name": "Animation2",
+   "parent": 179
+  },
+  "184": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777623",
+   "Name": "Animation3",
+   "parent": 179
+  },
+  "187": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507767968",
+   "Name": "FallAnim",
+   "parent": 186
+  },
+  "189": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766388",
+   "Name": "Animation1",
+   "parent": 188
+  },
+  "191": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766666",
+   "Name": "Animation2",
+   "parent": 188
+  },
+  "194": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765000",
+   "Name": "JumpAnim",
+   "parent": 193
+  },
+  "196": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770818",
+   "Name": "LaughAnim",
+   "parent": 195
+  },
+  "198": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770453",
+   "Name": "PointAnim",
+   "parent": 197
+  },
+  "200": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=2506281703",
+   "Name": "SitAnim",
+   "parent": 199
+  },
+  "202": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=522638767",
+   "Name": "ToolLungeAnim",
+   "parent": 201
+  },
+  "204": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507768375",
+   "Name": "ToolNoneAnim",
+   "parent": 203
+  },
+  "206": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=522635514",
+   "Name": "ToolSlashAnim",
+   "parent": 205
+  },
+  "208": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770239",
+   "Name": "WaveAnim",
+   "parent": 207
+  },
+  "211": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913376220",
+   "Name": "RunAnim",
+   "parent": 210
+  },
+  "213": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913384386",
+   "Name": "Swim",
+   "parent": 212
+  },
+  "215": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913389285",
+   "Name": "SwimIdle",
+   "parent": 214
+  },
+  "217": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=913402848",
+   "Name": "WalkAnim",
+   "parent": 216
+  },
+  "220": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=7715096377",
+   "Name": "Animation1",
+   "parent": 219
+  },
+  "1": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 0
+  },
+  "249": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 248
+  },
+  "250": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 248
+  },
+  "251": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 248
+  },
+  "252": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 248
+  },
+  "253": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 248
+  }
+ },
+ "content/models/Thumbnails/Mannequins/R15-plus.rbxm": {
+  "9": {
+   "class": "AnimationConstraint",
+   "Attachment0": 69,
+   "Attachment1": 4,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "Neck",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 1
+  },
+  "69": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0
+    ],
+    "x": -0.0014777183532714844,
+    "y": 0.48757290840148926,
+    "z": 0.1084219291806221
+   },
+   "Name": "NeckRigAttachment",
+   "parent": 52
+  },
+  "4": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": -0.0014774054288864136,
+    "y": -0.4899618625640869,
+    "z": 0.1685885190963745
+   },
+   "Name": "NeckRigAttachment",
+   "parent": 1
+  },
+  "29": {
+   "class": "AnimationConstraint",
+   "Attachment0": 123,
+   "Attachment1": 27,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "RightAnkle",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 23
+  },
+  "123": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": -0.02007901668548584,
+    "y": -0.8230063915252686,
+    "z": 0.04277150332927704
+   },
+   "Name": "RightAnkleRigAttachment",
+   "parent": 121
+  },
+  "27": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": -0.07418674230575562,
+    "y": 0.17695140838623047,
+    "z": 0.30490463972091675
+   },
+   "Name": "RightAnkleRigAttachment",
+   "parent": 23
+  },
+  "42": {
+   "class": "AnimationConstraint",
+   "Attachment0": 113,
+   "Attachment1": 39,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "LeftAnkle",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 35
+  },
+  "113": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 0.02018791437149048,
+    "y": -0.8230066299438477,
+    "z": 0.042771533131599426
+   },
+   "Name": "LeftAnkleRigAttachment",
+   "parent": 111
+  },
+  "39": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 0.07429558038711548,
+    "y": 0.17695116996765137,
+    "z": 0.30490460991859436
+   },
+   "Name": "LeftAnkleRigAttachment",
+   "parent": 35
+  },
+  "78": {
+   "class": "AnimationConstraint",
+   "Attachment0": 90,
+   "Attachment1": 79,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "Waist",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 47
+  },
+  "90": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 1.6480684280395508e-05,
+    "y": 0.5349019765853882,
+    "z": -0.003910630941390991
+   },
+   "Name": "WaistRigAttachment",
+   "parent": 88
+  },
+  "79": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 1.9878149032592773e-05,
+    "y": -0.7301214933395386,
+    "z": -0.02084706723690033
+   },
+   "Name": "WaistRigAttachment",
+   "parent": 47
+  },
+  "108": {
+   "class": "AnimationConstraint",
+   "Attachment0": 451,
+   "Attachment1": 102,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "Root",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 88
+  },
+  "451": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 2.4172980282045396e-18,
+    "y": -0.8544098734855652,
+    "z": 2.4172980282045396e-18
+   },
+   "Name": "RootRigAttachment",
+   "parent": 450
+  },
+  "102": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 1.6480684280395508e-05,
+    "y": 0.05575123429298401,
+    "z": 0.10315525531768799
+   },
+   "Name": "RootRigAttachment",
+   "parent": 88
+  },
+  "118": {
+   "class": "AnimationConstraint",
+   "Attachment0": 174,
+   "Attachment1": 115,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "LeftKnee",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 111
+  },
+  "174": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": -0.025009721517562866,
+    "y": -0.7401996850967407,
+    "z": 0.040365464985370636
+   },
+   "Name": "LeftKneeRigAttachment",
+   "parent": 172
+  },
+  "115": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 0.020044147968292236,
+    "y": 0.7733333110809326,
+    "z": -0.12837035953998566
+   },
+   "Name": "LeftKneeRigAttachment",
+   "parent": 111
+  },
+  "127": {
+   "class": "AnimationConstraint",
+   "Attachment0": 163,
+   "Attachment1": 125,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "RightKnee",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 121
+  },
+  "163": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 0.024330198764801025,
+    "y": -0.7402034997940063,
+    "z": 0.04093332588672638
+   },
+   "Name": "RightKneeRigAttachment",
+   "parent": 161
+  },
+  "125": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": -0.020007967948913574,
+    "y": 0.773329496383667,
+    "z": -0.128370463848114
+   },
+   "Name": "RightKneeRigAttachment",
+   "parent": 121
+  },
+  "142": {
+   "class": "AnimationConstraint",
+   "Attachment0": 62,
+   "Attachment1": 137,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "LeftShoulder",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 131
+  },
+  "62": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0
+    ],
+    "x": -0.3715510368347168,
+    "y": -0.042780280113220215,
+    "z": 0.03346959501504898
+   },
+   "Name": "LeftShoulderRigAttachment",
+   "parent": 61
+  },
+  "137": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 0.3007805347442627,
+    "y": 0.39521539211273193,
+    "z": 0.001527532935142517
+   },
+   "Name": "LeftShoulderRigAttachment",
+   "parent": 131
+  },
+  "157": {
+   "class": "AnimationConstraint",
+   "Attachment0": 54,
+   "Attachment1": 152,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "RightShoulder",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 146
+  },
+  "54": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0
+    ],
+    "x": 0.3715505599975586,
+    "y": -0.042781949043273926,
+    "z": 0.0334695503115654
+   },
+   "Name": "RightShoulderRigAttachment",
+   "parent": 53
+  },
+  "152": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": -0.3007810115814209,
+    "y": 0.3952137231826782,
+    "z": 0.0015273168683052063
+   },
+   "Name": "RightShoulderRigAttachment",
+   "parent": 146
+  },
+  "168": {
+   "class": "AnimationConstraint",
+   "Attachment0": 98,
+   "Attachment1": 165,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "RightHip",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 161
+  },
+  "98": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 0.4060118496417999,
+    "y": -0.08983856439590454,
+    "z": -0.014400646090507507
+   },
+   "Name": "RightHipRigAttachment",
+   "parent": 88
+  },
+  "165": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 0.02432495355606079,
+    "y": 0.7619216442108154,
+    "z": 0.010213449597358704
+   },
+   "Name": "RightHipRigAttachment",
+   "parent": 161
+  },
+  "181": {
+   "class": "AnimationConstraint",
+   "Attachment0": 100,
+   "Attachment1": 176,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "LeftHip",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 172
+  },
+  "100": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": -0.40597841143608093,
+    "y": -0.0898388922214508,
+    "z": -0.014400742948055267
+   },
+   "Name": "LeftHipRigAttachment",
+   "parent": 88
+  },
+  "176": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": -0.025040239095687866,
+    "y": 0.7619212865829468,
+    "z": 0.00964546948671341
+   },
+   "Name": "LeftHipRigAttachment",
+   "parent": 172
+  },
+  "190": {
+   "class": "AnimationConstraint",
+   "Attachment0": 148,
+   "Attachment1": 188,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "RightElbow",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 184
+  },
+  "148": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 0.23211407661437988,
+    "y": -0.4261941909790039,
+    "z": -0.0012959279119968414
+   },
+   "Name": "RightElbowRigAttachment",
+   "parent": 146
+  },
+  "188": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": -0.19861531257629395,
+    "y": 0.3916635513305664,
+    "z": -0.04941068962216377
+   },
+   "Name": "RightElbowRigAttachment",
+   "parent": 184
+  },
+  "200": {
+   "class": "AnimationConstraint",
+   "Attachment0": 133,
+   "Attachment1": 198,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "LeftElbow",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 194
+  },
+  "133": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": -0.23211383819580078,
+    "y": -0.4261941909790039,
+    "z": -0.0012957528233528137
+   },
+   "Name": "LeftElbowRigAttachment",
+   "parent": 131
+  },
+  "198": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 0.19861555099487305,
+    "y": 0.3916635513305664,
+    "z": -0.04941058158874512
+   },
+   "Name": "LeftElbowRigAttachment",
+   "parent": 194
+  },
+  "242": {
+   "class": "AnimationConstraint",
+   "Attachment0": 196,
+   "Attachment1": 240,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "LeftWrist",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 204
+  },
+  "196": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": -0.328840970993042,
+    "y": -0.4213578402996063,
+    "z": -0.05220499634742737
+   },
+   "Name": "LeftWristRigAttachment",
+   "parent": 194
+  },
+  "240": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 0.07225298881530762,
+    "y": 0.3350989818572998,
+    "z": 0.10638989508152008
+   },
+   "Name": "LeftWristRigAttachment",
+   "parent": 204
+  },
+  "282": {
+   "class": "AnimationConstraint",
+   "Attachment0": 186,
+   "Attachment1": 280,
+   "Enabled": true,
+   "IsKinematic": true,
+   "MaxForce": 0.0,
+   "MaxTorque": 3000.0,
+   "Name": "RightWrist",
+   "Transform": {
+    "rotation": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "parent": 244
+  },
+  "186": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": 0.328838586807251,
+    "y": -0.42135778069496155,
+    "z": -0.05220510810613632
+   },
+   "Name": "RightWristRigAttachment",
+   "parent": 184
+  },
+  "280": {
+   "class": "Attachment",
+   "CFrame": {
+    "rotation": 2,
+    "x": -0.07225537300109863,
+    "y": 0.3350990414619446,
+    "z": 0.10638949275016785
+   },
+   "Name": "RightWristRigAttachment",
+   "parent": 244
+  },
+  "13": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0
+    ],
+    "x": 3.129243850708008e-07,
+    "y": -0.16080975532531738,
+    "z": 0.10750828683376312
+   },
+   "Name": "HeadBase",
+   "Visible": false,
+   "parent": 1
+  },
+  "33": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0
+    ],
+    "x": -0.07450130581855774,
+    "y": -0.2017054557800293,
+    "z": -0.18410231173038483
+   },
+   "Name": "RightToeBase",
+   "Visible": false,
+   "parent": 23
+  },
+  "45": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0
+    ],
+    "x": 0.07415717840194702,
+    "y": -0.20170831680297852,
+    "z": -0.18410226702690125
+   },
+   "Name": "LeftToeBase",
+   "Visible": false,
+   "parent": 35
+  },
+  "51": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0
+    ],
+    "x": 1.9878149032592773e-05,
+    "y": -0.12425088882446289,
+    "z": -0.044027179479599
+   },
+   "Name": "Spine",
+   "Visible": false,
+   "parent": 47
+  },
+  "52": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": -6.753779485496231e-17,
+    "y": 0.5668519735336304,
+    "z": 0.015363998711109161
+   },
+   "Name": "Chest",
+   "Visible": false,
+   "parent": 51
+  },
+  "53": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": 0.22780799865722656,
+    "y": 0.1574559211730957,
+    "z": 0.14073210954666138
+   },
+   "Name": "RightClavicle",
+   "Visible": false,
+   "parent": 52
+  },
+  "61": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": -0.22780799865722656,
+    "y": 0.1574559211730957,
+    "z": 0.14073210954666138
+   },
+   "Name": "LeftClavicle",
+   "Visible": false,
+   "parent": 52
+  },
+  "206": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0
+    ],
+    "x": -0.01975703239440918,
+    "y": -0.023042678833007812,
+    "z": 0.19825688004493713
+   },
+   "Name": "LeftHandPinky1",
+   "Visible": false,
+   "parent": 204
+  },
+  "207": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": -0.0084000825881958,
+    "y": -0.09322202205657959,
+    "z": 0.014764010906219482
+   },
+   "Name": "LeftHandPinky2",
+   "Visible": false,
+   "parent": 206
+  },
+  "208": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": 0.032739996910095215,
+    "y": -0.07343101501464844,
+    "z": 0.0008060038089752197
+   },
+   "Name": "LeftHandPinky3",
+   "Visible": false,
+   "parent": 207
+  },
+  "212": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0
+    ],
+    "x": -0.04025709629058838,
+    "y": -0.027602672576904297,
+    "z": 0.1257120966911316
+   },
+   "Name": "LeftHandRing1",
+   "Visible": false,
+   "parent": 204
+  },
+  "213": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": -0.02790999412536621,
+    "y": -0.11886405944824219,
+    "z": -0.004193104803562164
+   },
+   "Name": "LeftHandRing2",
+   "Visible": false,
+   "parent": 212
+  },
+  "214": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": 0.05006003379821777,
+    "y": -0.09783601760864258,
+    "z": -0.005294300615787506
+   },
+   "Name": "LeftHandRing3",
+   "Visible": false,
+   "parent": 213
+  },
+  "218": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0
+    ],
+    "x": -0.05720710754394531,
+    "y": -0.0181427001953125,
+    "z": 0.0357636883854866
+   },
+   "Name": "LeftHandMiddle1",
+   "Visible": false,
+   "parent": 204
+  },
+  "219": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": -0.04510998725891113,
+    "y": -0.14535999298095703,
+    "z": -0.01804019883275032
+   },
+   "Name": "LeftHandMiddle2",
+   "Visible": false,
+   "parent": 218
+  },
+  "220": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": 0.04912996292114258,
+    "y": -0.14725995063781738,
+    "z": -0.024047698825597763
+   },
+   "Name": "LeftHandMiddle3",
+   "Visible": false,
+   "parent": 219
+  },
+  "224": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0
+    ],
+    "x": -0.05852711200714111,
+    "y": -0.0022857189178466797,
+    "z": -0.04623100906610489
+   },
+   "Name": "LeftHandIndex1",
+   "Visible": false,
+   "parent": 204
+  },
+  "225": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": -0.05042994022369385,
+    "y": -0.11852097511291504,
+    "z": -0.046625107526779175
+   },
+   "Name": "LeftHandIndex2",
+   "Visible": false,
+   "parent": 224
+  },
+  "226": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": 0.012869954109191895,
+    "y": -0.12859797477722168,
+    "z": -0.03192698955535889
+   },
+   "Name": "LeftHandIndex3",
+   "Visible": false,
+   "parent": 225
+  },
+  "230": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0
+    ],
+    "x": 0.07418286800384521,
+    "y": 0.163007915019989,
+    "z": -0.08140910416841507
+   },
+   "Name": "LeftHandThumb1",
+   "Visible": false,
+   "parent": 204
+  },
+  "231": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": 0.007600069046020508,
+    "y": -0.11731559038162231,
+    "z": -0.06306599080562592
+   },
+   "Name": "LeftHandThumb2",
+   "Visible": false,
+   "parent": 230
+  },
+  "232": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": 0.0056999921798706055,
+    "y": -0.08798801898956299,
+    "z": -0.04730001091957092
+   },
+   "Name": "LeftHandThumb3",
+   "Visible": false,
+   "parent": 231
+  },
+  "246": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0
+    ],
+    "x": 0.019752025604248047,
+    "y": -0.02304363250732422,
+    "z": 0.1982564926147461
+   },
+   "Name": "RightHandPinky1",
+   "Visible": false,
+   "parent": 244
+  },
+  "247": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": 0.008401036262512207,
+    "y": -0.09322202205657959,
+    "z": 0.014763981103897095
+   },
+   "Name": "RightHandPinky2",
+   "Visible": false,
+   "parent": 246
+  },
+  "248": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": -0.03274095058441162,
+    "y": -0.07343006134033203,
+    "z": 0.0008060038089752197
+   },
+   "Name": "RightHandPinky3",
+   "Visible": false,
+   "parent": 247
+  },
+  "252": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0
+    ],
+    "x": 0.040252089500427246,
+    "y": -0.027603745460510254,
+    "z": 0.12571167945861816
+   },
+   "Name": "RightHandRing1",
+   "Visible": false,
+   "parent": 244
+  },
+  "253": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": 0.02791595458984375,
+    "y": -0.11886298656463623,
+    "z": -0.0041930899024009705
+   },
+   "Name": "RightHandRing2",
+   "Visible": false,
+   "parent": 252
+  },
+  "254": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": -0.05005800724029541,
+    "y": -0.09783697128295898,
+    "z": -0.005294300615787506
+   },
+   "Name": "RightHandRing3",
+   "Visible": false,
+   "parent": 253
+  },
+  "260": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0
+    ],
+    "x": -0.07418787479400635,
+    "y": 0.1630079746246338,
+    "z": -0.0814095064997673
+   },
+   "Name": "RightHandThumb1",
+   "Visible": false,
+   "parent": 244
+  },
+  "261": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": -0.0075980424880981445,
+    "y": -0.11731672286987305,
+    "z": -0.0630660206079483
+   },
+   "Name": "RightHandThumb2",
+   "Visible": false,
+   "parent": 260
+  },
+  "262": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": -0.005699038505554199,
+    "y": -0.08798694610595703,
+    "z": -0.047299981117248535
+   },
+   "Name": "RightHandThumb3",
+   "Visible": false,
+   "parent": 261
+  },
+  "266": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0
+    ],
+    "x": 0.05853009223937988,
+    "y": -0.002286672592163086,
+    "z": -0.04623141139745712
+   },
+   "Name": "RightHandIndex1",
+   "Visible": false,
+   "parent": 244
+  },
+  "267": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": 0.05042994022369385,
+    "y": -0.11852097511291504,
+    "z": -0.046625107526779175
+   },
+   "Name": "RightHandIndex2",
+   "Visible": false,
+   "parent": 266
+  },
+  "268": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": -0.012874960899353027,
+    "y": -0.12859702110290527,
+    "z": -0.03192698955535889
+   },
+   "Name": "RightHandIndex3",
+   "Visible": false,
+   "parent": 267
+  },
+  "272": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     -1.2246468525851679e-16,
+     1.0,
+     -1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.2246468525851679e-16,
+     1.0
+    ],
+    "x": 0.05720210075378418,
+    "y": -0.0181427001953125,
+    "z": 0.03576328605413437
+   },
+   "Name": "RightHandMiddle1",
+   "Visible": false,
+   "parent": 244
+  },
+  "273": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": 0.04511702060699463,
+    "y": -0.14535999298095703,
+    "z": -0.01804019883275032
+   },
+   "Name": "RightHandMiddle2",
+   "Visible": false,
+   "parent": 272
+  },
+  "274": {
+   "class": "Bone",
+   "CFrame": {
+    "rotation": [
+     1.0,
+     -1.499759904157988e-32,
+     0.0,
+     1.499759904157988e-32,
+     1.0,
+     -0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "x": -0.049134016036987305,
+    "y": -0.14725995063781738,
+    "z": -0.024047698825597763
+   },
+   "Name": "RightHandMiddle3",
+   "Visible": false,
+   "parent": 273
+  }
+ },
+ "ExtraContent/places/AbuseReportingTest.rbxl": {
+  "1": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 0
+  }
+ },
+ "ExtraContent/places/Maquettes.rbxl": {
+  "228": {
+   "class": "Animation",
+   "AnimationId": "https://roblox.com/asset/?id=460805434",
+   "Name": "Tool",
+   "parent": 227
+  },
+  "230": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765644",
+   "Name": "ClimbAnim",
+   "parent": 229
+  },
+  "232": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507767968",
+   "Name": "FallAnim",
+   "parent": 231
+  },
+  "234": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766388",
+   "Name": "Animation1",
+   "parent": 233
+  },
+  "236": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766666",
+   "Name": "Animation2",
+   "parent": 233
+  },
+  "239": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765000",
+   "Name": "JumpAnim",
+   "parent": 238
+  },
+  "241": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://507767714",
+   "Name": "RunAnim",
+   "parent": 240
+  },
+  "243": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507768133",
+   "Name": "SitAnim",
+   "parent": 242
+  },
+  "245": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507784897",
+   "Name": "Swim",
+   "parent": 244
+  },
+  "247": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=481825862",
+   "Name": "SwimIdle",
+   "parent": 246
+  },
+  "249": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507768375",
+   "Name": "ToolNoneAnim",
+   "parent": 248
+  },
+  "251": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777826",
+   "Name": "RunAnim",
+   "parent": 250
+  },
+  "284": {
+   "class": "Animation",
+   "AnimationId": "https://roblox.com/asset/?id=182393478",
+   "Name": "Tool",
+   "parent": 283
+  },
+  "286": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180436334",
+   "Name": "ClimbAnim",
+   "parent": 285
+  },
+  "288": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180436148",
+   "Name": "FallAnim",
+   "parent": 287
+  },
+  "290": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180435571",
+   "Name": "Animation1",
+   "parent": 289
+  },
+  "292": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180435792",
+   "Name": "Animation2",
+   "parent": 289
+  },
+  "295": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=125750702",
+   "Name": "JumpAnim",
+   "parent": 294
+  },
+  "297": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180426354",
+   "Name": "RunAnim",
+   "parent": 296
+  },
+  "299": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=178130996",
+   "Name": "SitAnim",
+   "parent": 298
+  },
+  "301": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=182393478",
+   "Name": "ToolNoneAnim",
+   "parent": 300
+  },
+  "303": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180426354",
+   "Name": "WalkAnim",
+   "parent": 302
+  },
+  "30": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 0
+  }
+ },
+ "ExtraContent/places/Mobile.rbxl": {
+  "83": {
+   "class": "Animation",
+   "AnimationId": "https://roblox.com/asset/?id=182393478",
+   "Name": "Tool",
+   "parent": 82
+  },
+  "85": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180436334",
+   "Name": "ClimbAnim",
+   "parent": 84
+  },
+  "87": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180436148",
+   "Name": "FallAnim",
+   "parent": 86
+  },
+  "89": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180435571",
+   "Name": "Animation1",
+   "parent": 88
+  },
+  "91": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180435792",
+   "Name": "Animation2",
+   "parent": 88
+  },
+  "94": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=125750702",
+   "Name": "JumpAnim",
+   "parent": 93
+  },
+  "96": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180426354",
+   "Name": "RunAnim",
+   "parent": 95
+  },
+  "98": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=178130996",
+   "Name": "SitAnim",
+   "parent": 97
+  },
+  "100": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=182393478",
+   "Name": "ToolNoneAnim",
+   "parent": 99
+  },
+  "102": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=180426354",
+   "Name": "WalkAnim",
+   "parent": 101
+  },
+  "252": {
+   "class": "Animation",
+   "AnimationId": "https://roblox.com/asset/?id=460805434",
+   "Name": "Tool",
+   "parent": 251
+  },
+  "254": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765644",
+   "Name": "ClimbAnim",
+   "parent": 253
+  },
+  "256": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507767968",
+   "Name": "FallAnim",
+   "parent": 255
+  },
+  "258": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766388",
+   "Name": "Animation1",
+   "parent": 257
+  },
+  "260": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766666",
+   "Name": "Animation2",
+   "parent": 257
+  },
+  "263": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765000",
+   "Name": "JumpAnim",
+   "parent": 262
+  },
+  "265": {
+   "class": "Animation",
+   "AnimationId": "rbxassetid://507767714",
+   "Name": "RunAnim",
+   "parent": 264
+  },
+  "267": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507768133",
+   "Name": "SitAnim",
+   "parent": 266
+  },
+  "269": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507784897",
+   "Name": "Swim",
+   "parent": 268
+  },
+  "271": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=481825862",
+   "Name": "SwimIdle",
+   "parent": 270
+  },
+  "273": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507768375",
+   "Name": "ToolNoneAnim",
+   "parent": 272
+  },
+  "275": {
+   "class": "Animation",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777826",
+   "Name": "RunAnim",
+   "parent": 274
+  },
+  "1": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 6,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "VRTiltAndRollEnabled": false,
+   "parent": 0
+  }
+ },
+ "ExtraContent/places/MobileChatPlace.rbxl": {
+  "1": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 6,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "parent": 0
+  }
+ },
+ "ExtraContent/places/RhodiumUnitTest.rbxl": {
+  "1": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "parent": 0
+  }
+ },
+ "ExtraContent/places/VRFTUX.rbxl": {
+  "295": {
+   "class": "Camera",
+   "CameraSubject": -1,
+   "CameraType": 0,
+   "HeadLocked": true,
+   "HeadScale": 1.0,
+   "parent": 0
+  }
+ },
+ "content/avatar/morpherEditorR15.rbxmx": {
+  "152": {
+   "Name": "CheerAnim",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770677",
+   "parent": 151,
+   "class": "Animation"
+  },
+  "154": {
+   "Name": "ClimbAnim",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765644",
+   "parent": 153,
+   "class": "Animation"
+  },
+  "156": {
+   "Name": "Animation1",
+   "AnimationId": "http://www.roblox.com/asset/?id=507771019",
+   "parent": 155,
+   "class": "Animation"
+  },
+  "158": {
+   "Name": "Animation2",
+   "AnimationId": "http://www.roblox.com/asset/?id=507771955",
+   "parent": 155,
+   "class": "Animation"
+  },
+  "160": {
+   "Name": "Animation3",
+   "AnimationId": "http://www.roblox.com/asset/?id=507772104",
+   "parent": 155,
+   "class": "Animation"
+  },
+  "163": {
+   "Name": "Animation1",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776043",
+   "parent": 162,
+   "class": "Animation"
+  },
+  "165": {
+   "Name": "Animation2",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776720",
+   "parent": 162,
+   "class": "Animation"
+  },
+  "167": {
+   "Name": "Animation3",
+   "AnimationId": "http://www.roblox.com/asset/?id=507776879",
+   "parent": 162,
+   "class": "Animation"
+  },
+  "170": {
+   "Name": "Animation1",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777268",
+   "parent": 169,
+   "class": "Animation"
+  },
+  "172": {
+   "Name": "Animation2",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777451",
+   "parent": 169,
+   "class": "Animation"
+  },
+  "174": {
+   "Name": "Animation3",
+   "AnimationId": "http://www.roblox.com/asset/?id=507777623",
+   "parent": 169,
+   "class": "Animation"
+  },
+  "177": {
+   "Name": "FallAnim",
+   "AnimationId": "http://www.roblox.com/asset/?id=507767968",
+   "parent": 176,
+   "class": "Animation"
+  },
+  "179": {
+   "Name": "Animation1",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766388",
+   "parent": 178,
+   "class": "Animation"
+  },
+  "181": {
+   "Name": "Animation2",
+   "AnimationId": "http://www.roblox.com/asset/?id=507766666",
+   "parent": 178,
+   "class": "Animation"
+  },
+  "184": {
+   "Name": "JumpAnim",
+   "AnimationId": "http://www.roblox.com/asset/?id=507765000",
+   "parent": 183,
+   "class": "Animation"
+  },
+  "186": {
+   "Name": "LaughAnim",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770818",
+   "parent": 185,
+   "class": "Animation"
+  },
+  "188": {
+   "Name": "PointAnim",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770453",
+   "parent": 187,
+   "class": "Animation"
+  },
+  "190": {
+   "Name": "RunAnim",
+   "AnimationId": "http://www.roblox.com/asset/?id=507767714",
+   "parent": 189,
+   "class": "Animation"
+  },
+  "192": {
+   "Name": "SitAnim",
+   "AnimationId": "http://www.roblox.com/asset/?id=507768133",
+   "parent": 191,
+   "class": "Animation"
+  },
+  "194": {
+   "Name": "Swim",
+   "AnimationId": "http://www.roblox.com/asset/?id=507784897",
+   "parent": 193,
+   "class": "Animation"
+  },
+  "196": {
+   "Name": "SwimIdle",
+   "AnimationId": "http://www.roblox.com/asset/?id=481825862",
+   "parent": 195,
+   "class": "Animation"
+  },
+  "198": {
+   "Name": "ToolLungeAnim",
+   "AnimationId": "http://www.roblox.com/asset/?id=522638767",
+   "parent": 197,
+   "class": "Animation"
+  },
+  "200": {
+   "Name": "ToolNoneAnim",
+   "AnimationId": "http://www.roblox.com/asset/?id=507768375",
+   "parent": 199,
+   "class": "Animation"
+  },
+  "202": {
+   "Name": "ToolSlashAnim",
+   "AnimationId": "http://www.roblox.com/asset/?id=522635514",
+   "parent": 201,
+   "class": "Animation"
+  },
+  "204": {
+   "Name": "WalkAnim",
+   "AnimationId": "http://www.roblox.com/asset/?id=540798782",
+   "parent": 203,
+   "class": "Animation"
+  },
+  "206": {
+   "Name": "WaveAnim",
+   "AnimationId": "http://www.roblox.com/asset/?id=507770239",
+   "parent": 205,
+   "class": "Animation"
+  }
+ }
+}
